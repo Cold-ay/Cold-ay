@@ -1,20 +1,21 @@
-# Hi, I’m Collin
+<p align="center">
+  <img width="100%" alt="Collin AY · Hong Kong" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:12263A,58:0D535C,100:16746F&amp;height=160&amp;section=header&amp;text=Collin%20AY&amp;fontColor=FFFFFF&amp;fontSize=54&amp;fontAlignY=42&amp;desc=HONG%20KONG&amp;descSize=15&amp;descAlignY=64" />
+</p>
 
-I study computer science at City University of Hong Kong. I built NotchAgenda because I wanted to jot down a thought on my Mac without switching windows.
+I’m Collin, a computer science student at City University of Hong Kong. I’m drawn to small interfaces, messy datasets, and the ways people use AI at work. On campus, I help exchange students find their feet in Hong Kong.
 
-## NotchAgenda
+[Portfolio](https://cold-ay.github.io/) · [LinkedIn](https://www.linkedin.com/in/collin-ho-au-yeung/)
 
-Move the pointer to the top edge of the screen and a notebook drops down. Jot down a task, then move straight back to your work.
+## From Hong Kong to Vancouver and back
 
-![NotchAgenda opening from the top of a Mac display and capturing a task](https://raw.githubusercontent.com/Cold-ay/notchagenda/main/docs/notchagenda-mac-demo.gif)
+<img width="620" src="./journey.svg" alt="July 2025 to June 2026: software development intern at Tung Wah Group of Hospitals. July to August 2026: data science and statistics at UBC in Vancouver. From October 2026: Network Division intern at China Mobile Hong Kong. July 2027: expected computer science graduation from City University of Hong Kong." />
 
-I built the Mac panel with SwiftUI and AppKit. On iPhone and iPad, a Home Screen widget shows what’s coming up.
+## My toolkit
 
-[Get NotchAgenda on the App Store](https://apps.apple.com/app/notchagenda/id6828259061) · [Explore the code](https://github.com/Cold-ay/notchagenda)
+![Swift, Python, TypeScript, React, Git, and Vite](https://skillicons.dev/icons?i=swift,py,ts,react,git,vite&theme=dark)
 
-## Two more things to try
+Swift for Mac and iPhone interfaces, Python for data work, and TypeScript with React for the web.
 
-- **Payroll Arcade** — Clock in and a typing cat keeps you company as your shift earnings tick up. Enter the price of lunch to see how many minutes of work it takes to cover it. [Meet the cat](https://payroll-arcade.pages.dev/) · [Code](https://github.com/Cold-ay/payroll-arcade)
-- **Universal Doc Converter** — Drop in a few images, choose the page size, and save them as one PDF. The conversion happens in your browser. [Try the converter](https://cold-ay.github.io/pdf-converter/) · [Code](https://github.com/Cold-ay/pdf-converter)
+## A month on GitHub
 
-[More about me](https://cold-ay.github.io/) · [LinkedIn](https://www.linkedin.com/in/collin-ho-au-yeung/)
+<img width="100%" alt="Line chart of my daily GitHub contributions over the last 31 days" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Cold-ay&amp;days=31&amp;bg_color=12263A&amp;color=E3F1EF&amp;line=64DACB&amp;point=FFD684&amp;area=true&amp;area_color=27847D&amp;grid=false&amp;hide_title=true&amp;hide_border=true&amp;radius=12&amp;height=240" />

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390" role="img" aria-labelledby="title desc">
+  <title id="title">Collin’s study and work timeline</title>
+  <desc id="desc">Four stops from July 2025 to expected graduation in July 2027, in Hong Kong and Vancouver.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .date { fill: #16615d; font-size: 14px; font-weight: 650; letter-spacing: .6px; }
+    .place { fill: #12263a; font-size: 24px; font-weight: 700; }
+    .detail { fill: #3c535e; font-size: 18px; }
+  </style>
+  <rect width="620" height="390" rx="15" fill="#f2f7f5"/>
+  <path d="M36 44V227" fill="none" stroke="#19756e" stroke-width="4"/>
+  <path d="M36 227V323" fill="none" stroke="#688d8a" stroke-width="3" stroke-dasharray="4 6"/>
+  <g stroke="#19756e" stroke-width="4" fill="#f2f7f5">
+    <circle cx="36" cy="44" r="7"/><circle cx="36" cy="136" r="7"/>
+    <circle cx="36" cy="228" r="8" fill="#19756e"/>
+  </g>
+  <circle cx="36" cy="320" r="7" fill="#ffdb91" stroke="#85601d" stroke-width="3"/>
+  <g transform="translate(66 0)">
+    <text y="45" class="date">JUL 2025 – JUN 2026  ·  HONG KONG</text>
+    <text y="74" class="place">Tung Wah Group of Hospitals</text>
+    <text y="98" class="detail">Software development internship</text>
+    <text y="137" class="date">JUL – AUG 2026  ·  VANCOUVER</text>
+    <text y="166" class="place">University of British Columbia</text>
+    <text y="190" class="detail">Summer program in data science and statistics</text>
+    <text y="229" class="date">FROM OCT 2026  ·  HONG KONG</text>
+    <text y="258" class="place">China Mobile Hong Kong</text>
+    <text y="282" class="detail">Network Division internship</text>
+    <text y="321" class="date">EXPECTED JUL 2027  ·  HONG KONG</text>
+    <text y="350" class="place">City University of Hong Kong</text>
+    <text y="374" class="detail">BSc in Computer Science</text>
+  </g>
+</svg>
