@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Collin AY · Hong Kong" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:12263A,58:0D535C,100:16746F&amp;height=160&amp;section=header&amp;text=Collin%20AY&amp;fontColor=FFFFFF&amp;fontSize=54&amp;fontAlignY=42&amp;desc=HONG%20KONG&amp;descSize=15&amp;descAlignY=64" />
+  <img width="100%" alt="Collin AY" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:12263A,58:0D535C,100:16746F&amp;height=160&amp;section=header&amp;text=Collin%20AY&amp;fontColor=FFFFFF&amp;fontSize=54&amp;fontAlignY=42&amp;desc=HONG%20KONG&amp;descSize=15&amp;descAlignY=64" />
 </p>
 
 I’m Collin, a computer science student at City University of Hong Kong. I’m drawn to small interfaces, messy datasets, and the ways people use AI at work. On campus, I help exchange students find their feet in Hong Kong.
